@@ -1,28 +1,26 @@
-marks=int(input("Enter the marks:"))
-if(marks>=90):
-    {
-        print("GRADE: A")
-}
-elif marks>=75:
-    {
-    print("GRADE: B")
-}
-elif marks>=40:
-    {
-    print("GRADE: C")
-}
-elif marks>=30:
-    {
-    print("GRADE: D")
-}
+print("Enter marks for 5 subjects (out of 100):")
+subject1 = float(input("Subject 1: "))  
+subject2 = float(input("Subject 2: "))  
+subject3 = float(input("Subject 3: ")) 
+subject4 = float(input("Subject 4: "))  
+subject5 = float(input("Subject 5: "))  
+
+
+total = subject1 + subject2 + subject3 + subject4 + subject5
+average = total / 5
+
+
+if average >= 90:
+    grade = 'A'
+elif average >= 75:
+    grade = 'B'
+elif average >= 60:
+    grade = 'C'
+elif average >= 50:
+    grade = 'D'
 else:
-    {
-    print("GRADE: FAIL")
-}
-m1=int(input("Enter the marks for subject 1:"))
-m2=int(input("Enter the marks for subject 2:"))
-m3=int(input("Enter the marks for subject 3:"))
-m4=int(input("Enter the marks for subject 4:"))
-m5=int(input("Enter the marks for subject 5:"))
-avg=(m1+m2+m3+m4+m5)/5
-print("The Average of all the subjects is ",{avg})
+    grade = 'Fail'
+
+print("\n--- Result ---")
+print(f"Average Marks: {average:.2f}")
+print(f"Grade: {grade}")
